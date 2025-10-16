@@ -1,0 +1,139 @@
+/* Admin Dashboard Styles */
+.admin-dashboard-page {
+  max-width: 1200px;
+  padding-bottom: 3rem;
+}
+
+.admin-dashboard-page h1 {
+  font-size: 1.8rem;
+  color: #1a1a2e;
+  margin-bottom: 0.3rem;
+}
+
+.section-header {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.section-header h2 {
+  font-size: 1.2rem;
+  color: #1a1a2e;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.admin-dashboard-page .stat-card {
+  text-align: center;
+  padding: 1.2rem 0.8rem;
+  transition: transform 0.2s;
+}
+
+.admin-dashboard-page .stat-card:hover {
+  transform: translateY(-2px);
+}
+
+.admin-dashboard-page .stat-card.active {
+  border-left: 3px solid #27ae60;
+}
+
+.admin-dashboard-page .stat-card.inactive {
+  border-left: 3px solid #e74c3c;
+}
+
+.admin-dashboard-page .stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #05204A;
+}
+
+.admin-dashboard-page .stat-label {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.3rem;
+}
+
+/* Quick Actions */
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.action-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  background: white;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.action-card:hover {
+  border-color: #05204A;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.15);
+}
+
+.action-icon {
+  font-size: 2.5rem;
+}
+
+.action-label {
+  font-weight: 600;
+  color: #1a1a2e;
+  font-size: 1.1rem;
+}
+
+.action-count {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.action-count.pending {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-dashboard-page {
+    padding: 1rem;
+  }
+
+  .admin-dashboard-page h1 {
+    font-size: 1.4rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .quick-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .action-card {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-dashboard-page {
+    padding: 0.75rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+}

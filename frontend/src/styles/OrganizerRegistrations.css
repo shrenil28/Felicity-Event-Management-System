@@ -1,0 +1,160 @@
+/* Organizer Registrations Page Styles */
+.organizer-registrations-page {
+  max-width: 1200px;
+  padding-bottom: 3rem;
+}
+
+.reg-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.reg-header h1 {
+  font-size: 1.5rem;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.total-count {
+  color: #888;
+  margin-top: 0.3rem;
+}
+
+/* Filters */
+.filters-bar {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem;
+}
+
+.search-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.search-group input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.search-group input:focus {
+  border-color: #05204A;
+  outline: none;
+}
+
+.filter-controls {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.filter-controls select,
+.filter-controls input {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* Table */
+.registrations-table-wrapper {
+  overflow-x: auto;
+}
+
+.registrations-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.registrations-table th,
+.registrations-table td {
+  padding: 0.7rem 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+}
+
+.registrations-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #555;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.registrations-table tr:hover {
+  background: #fafbff;
+}
+
+.ticket-cell {
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #05204A;
+}
+
+.no-registrations {
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .organizer-registrations-page {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .reg-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .reg-header h1 {
+    font-size: 1.3rem;
+  }
+
+  .filters-bar {
+    padding: 0.8rem 1rem;
+  }
+
+  .search-group {
+    flex-direction: column;
+  }
+
+  .filter-controls {
+    flex-direction: column;
+  }
+
+  .filter-controls select,
+  .filter-controls input {
+    width: 100%;
+  }
+
+  .registrations-table th,
+  .registrations-table td {
+    padding: 0.5rem 0.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .reg-header h1 {
+    font-size: 1.1rem;
+  }
+
+  .registrations-table th,
+  .registrations-table td {
+    padding: 0.4rem;
+    font-size: 0.75rem;
+  }
+}

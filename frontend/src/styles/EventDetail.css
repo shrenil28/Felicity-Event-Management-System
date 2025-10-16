@@ -1,0 +1,401 @@
+/* Event Detail Page Styles */
+.event-detail-page {
+  max-width: 1200px;
+  padding-bottom: 3rem;
+}
+
+.btn-back {
+  background: none;
+  border: 1px solid #ddd;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: #555;
+  transition: all 0.2s;
+}
+
+.btn-back:hover {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.event-detail-header {
+  margin-bottom: 2rem;
+}
+
+.event-title-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.event-title-row h1 {
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.event-type-badge {
+  font-size: 1rem;
+  color: #05204A;
+  margin-top: 0.5rem;
+}
+
+.event-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .event-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .registration-form-card,
+  .registration-status-card {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .event-detail-page {
+    padding: 0 0 2rem;
+  }
+
+  .event-title-row h1 {
+    font-size: 1.5rem;
+  }
+
+  .meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-detail-header {
+    margin-bottom: 1.2rem;
+  }
+
+  .merch-items-table {
+    font-size: 0.8rem;
+  }
+
+  .merch-items-table th,
+  .merch-items-table td {
+    padding: 0.4rem 0.5rem;
+  }
+
+  .event-detail-page .stars .star {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .event-title-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .event-title-row h1 {
+    font-size: 1.3rem;
+  }
+
+  .tags-list {
+    gap: 0.3rem;
+  }
+
+  .tag {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+  }
+}
+
+.event-info-section .card {
+  margin-bottom: 1.5rem;
+}
+
+.event-info-section h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #1a1a2e;
+}
+
+.event-full-description {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  color: #444;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.meta-item label {
+  font-size: 0.8rem;
+  color: #888;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.meta-item span {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.status-text.open {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.status-text.closed {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.fee {
+  color: #05204A;
+  font-weight: 700;
+  font-size: 1.2rem !important;
+}
+
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  background: #eef2ff;
+  color: #05204A;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.merch-items-display {
+  margin-top: 1rem;
+}
+
+.merch-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.merch-items-table th,
+.merch-items-table td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.merch-items-table th {
+  background: #f0f2f5;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.merch-items-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.merch-purchase-section {
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+}
+
+.merch-purchase-section h3 {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  color: #1a1a2e;
+}
+
+.merch-purchase-table {
+  font-size: 0.82rem;
+}
+
+.merch-purchase-table th,
+.merch-purchase-table td {
+  padding: 0.45rem 0.4rem;
+  white-space: nowrap;
+}
+
+.merch-purchase-table input[type="number"] {
+  padding: 0.3rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  width: 50px;
+}
+
+.merch-total {
+  margin-top: 0.8rem;
+  text-align: right;
+  font-size: 1.1rem;
+  color: #05204A;
+}
+
+/* Registration Form Card */
+.registration-form-card,
+.registration-status-card {
+  position: sticky;
+  top: 5rem;
+}
+
+.registration-form-card h2,
+.registration-status-card h2 {
+  margin-bottom: 1rem;
+  color: #1a1a2e;
+}
+
+.custom-form-section,
+.merch-purchase-section {
+  margin-bottom: 1.5rem;
+}
+
+.custom-form-section h3,
+.merch-purchase-section h3 {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  color: #555;
+}
+
+.btn-register {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+.registration-reason {
+  color: #888;
+  font-style: italic;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.required {
+  color: #e74c3c;
+}
+
+/* Feedback Section */
+.event-detail-page .feedback-section {
+  margin-top: 2rem;
+}
+
+.event-detail-page .feedback-section h2 {
+  font-size: 1.3rem;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+
+.event-detail-page .feedback-anon-note {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+.event-detail-page .star-rating {
+  margin-bottom: 1rem;
+}
+
+.event-detail-page .star-rating label {
+  display: block;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.event-detail-page .stars {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.event-detail-page .stars .star {
+  font-size: 2rem;
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.15s, transform 0.15s;
+  user-select: none;
+}
+
+.event-detail-page .stars .star:hover {
+  transform: scale(1.15);
+}
+
+.event-detail-page .stars .star.filled {
+  color: #f39c12;
+}
+
+.event-detail-page .feedback-comment-group {
+  margin-bottom: 1rem;
+}
+
+.event-detail-page .feedback-comment-group label {
+  display: block;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.event-detail-page .feedback-comment-group textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  resize: vertical;
+  min-height: 80px;
+  font-family: inherit;
+}
+
+.event-detail-page .feedback-comment-group textarea:focus {
+  outline: none;
+  border-color: #05204A;
+}
+
+.event-detail-page .char-count {
+  text-align: right;
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-top: 0.2rem;
+}
+
+.event-detail-page .feedback-msg {
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.event-detail-page .feedback-msg.success {
+  background: #eafaf1;
+  color: #27ae60;
+  border: 1px solid #d5f5e3;
+}
+
+.event-detail-page .feedback-msg.error {
+  background: #fdf0ef;
+  color: #e74c3c;
+  border: 1px solid #fadbd8;
+}

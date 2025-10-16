@@ -1,0 +1,608 @@
+/* Profile Page Styling */
+
+.profile-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.profile-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.profile-section {
+  padding: 2rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f1f3f5;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.btn-edit {
+  padding: 0.6rem 1.2rem;
+  background: #05204A;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-edit:hover {
+  background: #03152d;
+  transform: translateY(-2px);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.info-item label {
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.info-item p {
+  color: #333;
+  font-size: 1rem;
+  margin: 0;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+}
+
+.info-item input {
+  padding: 0.75rem;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.info-item input:focus {
+  outline: none;
+  border-color: #05204A;
+}
+
+.profile-page .field-hint {
+  display: block;
+  font-size: 0.8rem;
+  color: #8892b0;
+  margin-top: 0.35rem;
+}
+
+.role-badge {
+  display: inline-block;
+  background: #E1E2EF !important;
+  color: #02020A !important;
+  padding: 0.75rem 1rem !important;
+  font-weight: 600;
+  border: 2px solid #05204A;
+  border-radius: 6px;
+}
+
+/* Interests Section */
+.interests-section {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: #E1E2EF;
+  border-radius: 12px;
+}
+
+.interests-section h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.interests-hint {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.interests-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.interest-tag {
+  padding: 0.6rem 1.2rem;
+  border: 2px solid #BFACAA;
+  background: white;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #02020A;
+}
+
+.interest-tag:hover {
+  border-color: #05204A;
+  transform: translateY(-2px);
+}
+
+.interest-tag.selected {
+  background: #05204A;
+  color: white;
+  border-color: #05204A;
+}
+
+.custom-interest-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+.custom-interest-row input {
+  flex: 1;
+  max-width: 250px;
+  padding: 0.5rem 1rem;
+  border: 2px solid #ddd;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.custom-interest-row input:focus {
+  border-color: #05204A;
+}
+
+.btn-add-interest {
+  padding: 0.5rem 1rem;
+  background: #05204A;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+.btn-add-interest:hover {
+  opacity: 0.85;
+}
+
+.no-interests {
+  color: #888;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.interests-display {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 2px solid #f1f3f5;
+}
+
+.interests-display h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.interests-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+/* Clubs Followed Section */
+.clubs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.club-card {
+  padding: 1.5rem;
+  background: #E1E2EF;
+  border-radius: 12px;
+  border: 2px solid #BFACAA;
+  transition: all 0.3s;
+}
+
+.club-card:hover {
+  border-color: #05204A;
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(5, 32, 74, 0.15);
+}
+
+.club-info h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  color: #02020A;
+}
+
+.club-category {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  background: #05204A;
+  color: white;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.club-email {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0.5rem 0 0 0;
+}
+
+.club-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.btn-view {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  background: #05204A;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-view:hover {
+  background: #03152d;
+  transform: translateY(-2px);
+}
+
+.btn-unfollow {
+  padding: 0.6rem 1rem;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-unfollow:hover {
+  background: #ee5a52;
+  transform: translateY(-2px);
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #666;
+}
+
+.empty-state p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.empty-state a {
+  color: #05204A;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid #BFACAA;
+  transition: all 0.2s;
+}
+
+.empty-state a:hover {
+  color: #03152d;
+  border-bottom-color: #05204A;
+}
+
+/* Form Actions */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #05204A;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 2rem;
+}
+
+.btn-cancel {
+  padding: 0.8rem 1.5rem;
+  background: #f1f3f5;
+  color: #495057;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+  background: #e9ecef;
+}
+
+/* Message Alerts */
+.message {
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.message.success {
+  background: #d3f9d8;
+  color: #2f9e44;
+  border-left: 4px solid #51cf66;
+}
+
+.message.error {
+  background: #ffe0e0;
+  color: #c92a2a;
+  border-left: 4px solid #ff6b6b;
+}
+
+/* Password Reset Section */
+.reset-info-text {
+  margin-bottom: 1rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.reset-pending-text {
+  color: #666;
+  font-style: italic;
+}
+
+/* Reset Status Box */
+.reset-status-box {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #dee2e6;
+}
+
+.reset-status-box.reset-pending {
+  background: #fff9db;
+  border-color: #ffd43b;
+}
+
+.reset-status-box.reset-approved {
+  background: #d3f9d8;
+  border-color: #51cf66;
+}
+
+.reset-status-box.reset-rejected {
+  background: #ffe0e0;
+  border-color: #ff6b6b;
+}
+
+.reset-status-title {
+  font-size: 1rem;
+  margin: 0 0 0.8rem;
+  color: #333;
+}
+
+.reset-status-details {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.reset-status-details p {
+  margin: 0.4rem 0;
+  color: #495057;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.reset-pending-note {
+  margin-top: 0.5rem !important;
+  color: #666 !important;
+  font-style: italic;
+}
+
+.reset-approved-note {
+  margin-top: 0.5rem !important;
+  color: #0a7c42 !important;
+  font-style: italic;
+}
+
+/* Reset Badges */
+.reset-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.reset-badge-pending {
+  background: #ffd43b;
+  color: #000;
+}
+
+.reset-badge-approved {
+  background: #51cf66;
+  color: #fff;
+}
+
+.reset-badge-rejected {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+/* Password Reset History */
+.reset-history-section {
+  margin-top: 2rem;
+  border-top: 1px solid #eee;
+  padding-top: 1.5rem;
+}
+
+.reset-history-section h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  color: #1a1a2e;
+}
+
+.reset-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.reset-history-item {
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #dee2e6;
+  background: #f8f9fa;
+}
+
+.reset-history-item.reset-pending {
+  border-left-color: #ffd43b;
+  background: #fffef5;
+}
+
+.reset-history-item.reset-approved {
+  border-left-color: #51cf66;
+  background: #f0fdf4;
+}
+
+.reset-history-item.reset-rejected {
+  border-left-color: #ff6b6b;
+  background: #fff5f5;
+}
+
+.reset-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.reset-history-date {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.reset-history-reason,
+.reset-history-note {
+  margin: 0.2rem 0 0;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-page {
+    padding: 1rem;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.2rem;
+  }
+
+  .profile-section {
+    padding: 1.2rem;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+
+  .clubs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .club-actions {
+    flex-direction: column;
+  }
+
+  .interests-grid {
+    gap: 0.5rem;
+  }
+
+  .interest-tag {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.82rem;
+  }
+
+  .custom-interest-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .custom-interest-row input {
+    max-width: 100%;
+  }
+}
