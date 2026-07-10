@@ -184,7 +184,3 @@ node seedAdmin.js
 | GET | `/admin/stats` | Admin | Platform statistics |
 
 ---
-
-## License
-
-MIT
